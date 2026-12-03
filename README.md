@@ -27,6 +27,8 @@ Regardless of the version of the file, you need the following columns:
 - year of foundation
 - province or state
 
+Moreover, replicating Figure A2 requires obtaining the 1852 Canadian census microdata. This file can also be requested by writing directly to Professor Lisa Dillon (ly.dillon@umontreal.ca).
+
 In addition, find in the repository the following files:
 
 - data_aux/censuses_dates.xlsx
@@ -38,4 +40,4 @@ The first file provides the exact dates associated with the censuses that were i
 
 Use the file master.R to fun the code in the correct order. The construction of the timelines is currently very computationally demanding and takes a few days to run on a personal computer. I will soon make a faster version available.
 
-Once the timelines are constructed, the analytic part of the code (from get_moves.R onwards) is not overly computationally demanding and does not modify the timeline files, so it can be run independently once the timeline files are produced.
+Once the timelines are constructed, the analytic part of the code (from get_moves.R onwards) is not very computationally demanding and does not modify the timeline files, so it can be run independently once the timeline files are produced.
